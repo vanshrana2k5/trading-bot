@@ -1,0 +1,124 @@
+2026-05-08 16:08:52 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:08:52 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:08:52 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2026-05-08 16:08:52 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1778236732298}
+2026-05-08 16:08:53 | ERROR    | trading_bot.client | HTTP error on POST /fapi/v1/order | status: 401 | body: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-08 16:10:19 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:10:19 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:10:19 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2026-05-08 16:10:19 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1778236819794}
+2026-05-08 16:10:20 | ERROR    | trading_bot.client | HTTP error on POST /fapi/v1/order | status: 401 | body: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-08 16:11:34 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:11:34 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:11:34 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2026-05-08 16:11:34 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1778236894234}
+2026-05-08 16:11:35 | ERROR    | trading_bot.client | HTTP error on POST /fapi/v1/order | status: 401 | body: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-08 16:15:14 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:15:14 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:15:14 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2026-05-08 16:15:14 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1778237114707}
+2026-05-08 16:15:15 | ERROR    | trading_bot.client | HTTP error on POST /fapi/v1/order | status: 401 | body: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-08 16:24:54 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:24:54 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://dapi.binance.com)
+2026-05-08 16:24:54 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2026-05-08 16:24:54 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1778237694617}
+2026-05-08 16:24:55 | ERROR    | trading_bot.client | HTTP error on POST /fapi/v1/order | status: 404 | body: <!DOCTYPE html>
+<!-- saved from url=(0032)https://www.binance.com/en/error -->
+<html>
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <meta name="format-detection" content="telephone=no,email=no,address=no">
+  <title>Binance</title>
+  <link rel="Shortcut Icon" href="https://www.binance.com/en/favicon.ico">
+  <style>
+    body {
+      margin: 0
+    }
+
+    .img {
+      width: 611px;
+      margin: 68px auto 0
+    }
+
+    .info {
+      width: 370px;
+      margin: 0 auto;
+      text-align: center;
+      font-family: Arial;
+    }
+
+    .info h3 {
+      margin: 0;
+      font-size: 25px;
+      color: #333;
+      font-weight: normal;
+    }
+
+    .info p {
+      font-size: 14px;
+      font-family: Arial;
+      color: #333;
+      line-height: 18px;
+      margin: 0
+    }
+
+    .info button {
+      margin-top: 20px;
+      width: 231px;
+      height: 34px;
+      background: #FFFFFF;
+      border: 1px solid #F0B90B;
+      box-sizing: border-box;
+      border-radius: 3px;
+      font-size: 14px;
+      line-height: 16px;
+      color: #F0B90B;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="img"><img alt="" src="/errorPages/404.jpg"></div>
+  <div class="info">
+    <h3>åºéå¦ï¼æ¨è®¿é®çç½é¡µä¸å­å¨ã</h3>
+    <p>Sorry! The page youâre looking for cannot be found.</p>
+    <a href="/">
+      <button>Return to Binance home page</button>
+    </a>
+  </div>
+
+</body>
+
+</html>
+
+2026-05-08 16:25:59 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:25:59 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:25:59 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=BUY type=MARKET qty=0.01
+2026-05-08 16:25:59 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1778237759126}
+2026-05-08 16:26:00 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order | status: 200 | response: {'orderId': 13120462122, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'zy5jSRpoKY3sx9N6KCPkQ7', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1778237760120}
+2026-05-08 16:26:00 | INFO     | trading_bot.orders | Order placed ✓ → orderId=13120462122 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-05-08 16:26:42 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:26:42 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:26:42 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=150000
+2026-05-08 16:26:42 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '150000', 'timeInForce': 'GTC', 'timestamp': 1778237802632}
+2026-05-08 16:26:43 | DEBUG    | trading_bot.client | ← POST /fapi/v1/order | status: 200 | response: {'orderId': 13120463641, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'jZgcNvuqhjQ6OjHDlVWr7a', 'price': '150000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1778237803553}
+2026-05-08 16:26:43 | INFO     | trading_bot.orders | Order placed ✓ → orderId=13120463641 status=NEW executedQty=0.0000 avgPrice=0.00
+2026-05-08 16:26:51 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:26:51 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:26:51 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01
+2026-05-08 16:26:51 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '90000', 'timestamp': 1778237811729}
+2026-05-08 16:26:52 | ERROR    | trading_bot.client | HTTP error on POST /fapi/v1/order | status: 400 | body: {'code': -4120, 'msg': 'Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.'}
+2026-05-08 16:30:45 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:30:45 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:30:45 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01
+2026-05-08 16:30:45 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': '0.01', 'stopPrice': '90000', 'closePosition': 'false', 'timestamp': 1778238045148}
+2026-05-08 16:30:46 | ERROR    | trading_bot.client | HTTP error on POST /fapi/v1/order | status: 400 | body: {'code': -4120, 'msg': 'Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.'}
+2026-05-08 16:32:50 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:32:50 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:34:21 | INFO     | trading_bot | Logging started → logs\trading_bot_20260508.log
+2026-05-08 16:34:21 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-08 16:34:21 | INFO     | trading_bot.orders | Placing order → symbol=BTCUSDT side=SELL type=STOP qty=0.01 price=90000
+2026-05-08 16:34:21 | DEBUG    | trading_bot.client | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.01', 'stopPrice': '90000', 'price': '90000', 'timeInForce': 'GTC', 'timestamp': 1778238261312}
+2026-05-08 16:34:22 | ERROR    | trading_bot.client | HTTP error on POST /fapi/v1/order | status: 400 | body: {'code': -4120, 'msg': 'Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.'}
