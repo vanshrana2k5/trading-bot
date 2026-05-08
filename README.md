@@ -4,6 +4,8 @@ A Python CLI application to place orders on Binance USDT-M Futures Testnet with 
 
 ## Project Structure
 
+## Project Structure
+
 trading_bot/
   bot/
     __init__.py          # Package exports
