@@ -4,8 +4,7 @@ A Python CLI application to place orders on Binance USDT-M Futures Testnet with 
 
 ## Project Structure
 
-## Project Structure
-
+```
 trading_bot/
   bot/
     __init__.py          # Package exports
@@ -17,41 +16,58 @@ trading_bot/
   cli.py                 # CLI entry point (Typer)
   requirements.txt
   README.md
+```
 
 ## Setup
 
 ### 1. Clone the repository
+```bash
 git clone https://github.com/vanshrana2k5/trading-bot.git
 cd trading-bot
+```
 
 ### 2. Install dependencies
+```bash
 pip install -r requirements.txt
+```
 
-### 3. Create a .env file in the project root
+### 3. Create a `.env` file in the project root
+```
 BINANCE_API_KEY=your_testnet_api_key
 BINANCE_API_SECRET=your_testnet_api_secret
-
+```
 Get your API keys from: https://testnet.binancefuture.com
 
 ## How to Run
 
 ### Market BUY order
+```bash
 python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.01
+```
 
 ### Market SELL order
+```bash
 python cli.py --symbol BTCUSDT --side SELL --type MARKET --quantity 0.01
+```
 
 ### Limit BUY order
+```bash
 python cli.py --symbol BTCUSDT --side BUY --type LIMIT --quantity 0.01 --price 80000
+```
 
 ### Limit SELL order
+```bash
 python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.01 --price 150000
+```
 
 ### View all options
+```bash
 python cli.py --help
+```
 
 ## Sample Output
 
+```
 Order Request:
   Symbol    BTCUSDT
   Side      BUY
@@ -65,13 +81,14 @@ Order Response:
   Avg Price     0.00
 
 ✓ Order placed successfully!
+```
 
 ## Logging
 
-Logs are saved daily to logs/trading_bot_YYYYMMDD.log
-Each log entry includes timestamp, level, and message.
-Both API requests and responses are logged.
-Errors are logged with full details.
+- Logs saved daily to `logs/trading_bot_YYYYMMDD.log`
+- Each entry includes timestamp, level, and message
+- API requests and responses are both logged
+- Errors logged with full Binance error codes
 
 ## Assumptions
 
@@ -82,7 +99,7 @@ Errors are logged with full details.
 
 ## Error Handling
 
-- Invalid symbol, side, order type → clear validation message
-- Missing required fields (e.g. price for LIMIT) → descriptive error
+- Invalid symbol, side, or order type → clear validation message
+- Missing price for LIMIT order → descriptive error
 - API errors → logged and displayed with Binance error code
 - Network failures → caught and reported cleanly
