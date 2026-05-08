@@ -1,3 +1,4 @@
+# Validates all user input before sending to Binance API
 from decimal import Decimal, InvalidOperation
 from typing import Optional
 
