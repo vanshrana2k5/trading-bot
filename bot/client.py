@@ -1,3 +1,4 @@
+# Binance Futures REST API client with HMAC signing and error handling
 import hashlib
 import hmac
 import time
